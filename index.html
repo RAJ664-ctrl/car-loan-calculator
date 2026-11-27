@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Car Loan Calculator</title>
+
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>Car Loan Calculator</h1>
+        <p>Calculate your estimated car loan instalment</p>
+
+        <div class="calculator">
+
+            <label>Car Price (RM)</label>
+            <input type="number" id="carPrice" placeholder="Enter car price">
+
+            <label>Down Payment (RM)</label>
+            <input type="number" id="downPayment" placeholder="Enter down payment">
+
+            <label>Annual Interest Rate (%)</label>
+            <input type="number" id="interestRate" placeholder="Enter interest rate">
+
+            <label>Loan Period</label>
+            <select id="loanPeriod">
+                <option value="">Select loan period</option>
+                <option value="5">5 Years</option>
+                <option value="7">7 Years</option>
+                <option value="9">9 Years</option>
+            </select>
+
+            <button onclick="calculateLoan()">Calculate Loan</button>
+
+            <button onclick="resetCalculator()" class="reset">Reset</button>
+
+            <div id="result">
+
+                <h2>Loan Results</h2>
+
+                <p id="loanAmount">Loan Amount: RM 0.00</p>
+
+                <p id="totalInterest">Total Interest: RM 0.00</p>
+
+                <p id="monthlyPayment">Monthly Instalment: RM 0.00</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
